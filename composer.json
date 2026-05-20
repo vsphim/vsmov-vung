@@ -1,0 +1,32 @@
+{
+    "name": "vsmov/theme-vung",
+    "description": "VsMov's vung theme",
+    "type": "library",
+    "authors": [
+        {
+            "name": "vsmov",
+            "email": "vsmov@gmail.com"
+        }
+    ],
+    "require": {
+        "laravel/framework": "^6|^7|^8",
+        "ckfinder/ckfinder-laravel-package": "v3.5.2.1",
+        "vsphim/vsmov-core": "^1.0.1"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "VsMov\\ThemeVung\\": "src/",
+            "VsMov\\ThemeVung\\Database\\Factories\\": "database/factories/",
+            "VsMov\\ThemeVung\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VsMov\\ThemeVung\\ThemeVungServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
